@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FA">
+
+    <!-- Barre de recherche -->
+    <EditText
+        android:id="@+id/etRechercheGlobale"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Rechercher un livre, membre..."
+        android:textColor="#000000"
+        android:textColorHint="#888888"
+        android:padding="16dp"
+        android:layout_margin="8dp"
+        android:background="#FFFFFF"
+        android:inputType="text"/>
+
+    <!-- Résultats -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/layoutResultats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp"/>
+
+    </ScrollView>
+
+</LinearLayout>

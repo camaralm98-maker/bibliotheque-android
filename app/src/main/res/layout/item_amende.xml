@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:background="#FFFFFF">
+
+        <!-- Icône -->
+        <TextView
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:text="💰"
+            android:textSize="24sp"
+            android:gravity="center"/>
+
+        <!-- Infos -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp">
+
+            <TextView
+                android:id="@+id/tvNomMembreAmende"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nom membre"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A2E"/>
+
+            <TextView
+                android:id="@+id/tvTitreLivreAmende"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Titre livre"
+                android:textSize="12sp"
+                android:textColor="#6C757D"/>
+
+            <TextView
+                android:id="@+id/tvMontantAmende"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 GNF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#DC3545"/>
+        </LinearLayout>
+
+        <!-- Statut -->
+        <TextView
+            android:id="@+id/tvStatutAmende"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Impayée"
+            android:textSize="11sp"
+            android:textColor="#FFFFFF"
+            android:background="#DC3545"
+            android:padding="4dp"
+            android:layout_gravity="center_vertical"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

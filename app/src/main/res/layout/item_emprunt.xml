@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="#FFFFFF">
+
+        <!-- Ligne 1 : Titre et statut -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:id="@+id/tvTitreEmprunt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Titre du livre"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A2E"/>
+
+            <TextView
+                android:id="@+id/tvStatutEmprunt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="En cours"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:background="#FFC107"
+                android:padding="4dp"/>
+        </LinearLayout>
+
+        <!-- Ligne 2 : Membre -->
+        <TextView
+            android:id="@+id/tvMembreEmprunt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nom membre"
+            android:textSize="12sp"
+            android:textColor="#6C757D"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Ligne 3 : Date retour -->
+        <TextView
+            android:id="@+id/tvDateRetour"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Retour : 01/01/2026"
+            android:textSize="11sp"
+            android:textColor="#FD7E14"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Boutons -->
+        <LinearLayout
+            android:id="@+id/layoutBoutons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnRetourner"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Retourner"
+                android:textSize="12sp"
+                android:backgroundTint="#198754"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnRenouveler"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Renouveler"
+                android:textSize="12sp"
+                android:backgroundTint="#0D6EFD"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

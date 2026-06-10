@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etTitre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Titre *"
+        android:layout_marginBottom="8dp"
+        android:inputType="text"/>
+
+    <EditText
+        android:id="@+id/etAuteur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Auteur *"
+        android:layout_marginBottom="8dp"
+        android:inputType="text"/>
+
+    <EditText
+        android:id="@+id/etIsbn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ISBN"
+        android:layout_marginBottom="8dp"
+        android:inputType="text"/>
+
+    <Spinner
+        android:id="@+id/spinnerCategorie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etExemplaires"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre d'exemplaires"
+        android:inputType="number"
+        android:text="1"/>
+
+</LinearLayout>

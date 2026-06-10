@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Info utilisateur -->
+        <TextView
+            android:id="@+id/tvEmailActuel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connecté en tant que : "
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:background="#198754"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Modifier profil -->
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="#FFFFFF">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mon profil"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A1A2E"
+                    android:layout_marginBottom="16dp"/>
+
+                <EditText
+                    android:id="@+id/etNomProfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nom complet"
+                    android:textColor="#000000"
+                    android:textColorHint="#888888"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="#FFFFFF"
+                    android:inputType="text"/>
+
+                <EditText
+                    android:id="@+id/etEmailProfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Email"
+                    android:textColor="#000000"
+                    android:textColorHint="#888888"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="#FFFFFF"
+                    android:inputType="textEmailAddress"/>
+
+                <Button
+                    android:id="@+id/btnModifierProfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mettre à jour"
+                    android:backgroundTint="#198754"
+                    android:textColor="#FFFFFF"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Changer mot de passe -->
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="#FFFFFF">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Changer le mot de passe"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A1A2E"
+                    android:layout_marginBottom="16dp"/>
+
+                <EditText
+                    android:id="@+id/etAncienMotDePasse"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Ancien mot de passe"
+                    android:textColor="#000000"
+                    android:textColorHint="#888888"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="#FFFFFF"
+                    android:inputType="textPassword"/>
+
+                <EditText
+                    android:id="@+id/etNouveauMotDePasse"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nouveau mot de passe"
+                    android:textColor="#000000"
+                    android:textColorHint="#888888"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="#FFFFFF"
+                    android:inputType="textPassword"/>
+
+                <Button
+                    android:id="@+id/btnChangerMotDePasse"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Changer le mot de passe"
+                    android:backgroundTint="#FFC107"
+                    android:textColor="#FFFFFF"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>
